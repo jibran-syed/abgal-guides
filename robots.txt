@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jibran-syed.github.io/abgal-guides/sitemap.xml
