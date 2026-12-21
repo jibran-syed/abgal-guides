@@ -1,0 +1,9 @@
+# ABGAL (@abgal-ai) — Practical AI & Automation Playbooks for US Small Business
+
+> Optional AI discovery index (supplemental to sitemap.xml and JSON-LD structured data; does not replace standard web indexing). Concise, honest automation guides and YouTube Shorts for US plumbers, HVAC techs, dentists, realtors, contractors, solo LLC founders, and small agencies. Every guide includes verified USD cost comparisons, official vendor sources, free-tier limits, and compliance caveats (A2P 10DLC, HIPAA, TCPA).
+
+## YouTube Channel
+- https://www.youtube.com/@abgal-ai
+
+## Published Playbooks & Video Guides
+- [Stop Overpaying For Dental Review Texts](https://jibran-syed.github.io/abgal-guides/guides/stop-overpaying-for-dental-review-texts.html) (Dentists & Clinics) | Cost: $300/mo → $15/mo | Video: https://youtube.com/shorts/84elh-HprB0: Independent US dental practice owner can cut Birdeye / Podium ($300/mo) down to $15/mo using Google Sheets + Make.com + Twilio SMS.
